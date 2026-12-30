@@ -1,0 +1,42 @@
+Construct_ID,split,Peptide_Signal_seen_in_training,AntigenBindingDomain_seen_in_training,Hinge_seen_in_training,TM_seen_in_training,Tail_seen_in_training,n_modules_absent_from_training,generalization_task,true_class
+276.MG VI,validation,yes,yes,yes,yes,yes,0,recombination of known modules,Low
+pRRL.SIN.EF1A.JAG1-F1.GS.CAR-2G,validation,yes,no,yes,yes,yes,1,novel module(s),High
+F8-FR4 III,validation,yes,yes,yes,yes,no,1,novel module(s),Low
+Epcam(CD326)-CD8h-CD28TM-CD28z,validation,yes,no,yes,yes,yes,1,novel module(s),High
+806-KIR,validation,yes,no,no,yes,yes,2,novel module(s),High
+TAG72-hIGg4_CD4TM_41BBz,validation,yes,yes,yes,no,yes,1,novel module(s),Low
+CD22-KIRS2,validation,yes,yes,yes,yes,yes,0,recombination of known modules,High
+pRRL.SIN.EF1A.JAG1-F1.GS.CAR-3G,validation,yes,no,yes,yes,yes,1,novel module(s),Low
+276.MG-Pschanged-BBz,validation,yes,yes,yes,yes,yes,0,recombination of known modules,High
+F263-KIRS2,validation,yes,yes,yes,yes,yes,0,recombination of known modules,High
+C2B8-CD828z,validation,yes,no,yes,yes,yes,1,novel module(s),High
+CD20-CD19_CD8h_CD8TM_BBz,validation,yes,no,yes,yes,yes,1,novel module(s),High
+CD19-CD20_CD8h_CD8TM_BBz,validation,yes,no,yes,yes,yes,1,novel module(s),High
+BLY3_CD28h_CD28TM_CD28Z,validation,yes,no,yes,yes,yes,1,novel module(s),Low
+F8-FR4 V,validation,yes,yes,yes,yes,yes,0,recombination of known modules,High
+TAG72-hIGg4_CD28TM_28z,validation,yes,yes,yes,yes,yes,0,recombination of known modules,Low
+CD44_NWS_CD28T_CD28z,validation,yes,yes,yes,yes,yes,0,recombination of known modules,High
+pRRL.SIN.EF1A.JAG1-F1.218.CAR-3G,validation,yes,yes,yes,yes,yes,0,recombination of known modules,Low
+276.MG VIII,validation,yes,yes,yes,yes,yes,0,recombination of known modules,Low
+HD37_CD28h_CD28TM_CD28Z,validation,yes,no,yes,yes,yes,1,novel module(s),Low
+F263-BBZ,test,yes,yes,yes,yes,yes,0,recombination of known modules,High
+CAR6,test,yes,no,no,yes,no,3,novel module(s),Low
+276.MG III,test,yes,yes,yes,yes,no,1,novel module(s),High
+F8-FR4 II,test,yes,yes,yes,yes,yes,0,recombination of known modules,High
+RW03_CD8a_CD28_CD3Z,test,yes,no,yes,yes,no,2,novel module(s),High
+276.MG-KIRS2,test,no,yes,yes,yes,yes,1,novel module(s),High
+HB12b_CD28h_CD28TM_CD28Z,test,yes,no,yes,yes,yes,1,novel module(s),Low
+276.MG IV,test,yes,yes,yes,yes,yes,0,recombination of known modules,High
+HER2(CN)-CD8-CD28TM-41BBz,test,yes,no,yes,yes,yes,1,novel module(s),Low
+GD2-28z,test,no,no,yes,yes,no,3,novel module(s),Low
+276.MG VII,test,yes,yes,yes,yes,yes,0,recombination of known modules,Low
+M410-L_KIRS2_DAP12,test,no,no,no,yes,yes,3,novel module(s),Low
+F8-FR4 VII,test,yes,yes,yes,yes,yes,0,recombination of known modules,Low
+806-BBZ-CAR,test,yes,no,yes,yes,no,2,novel module(s),High
+M410_KIRS2_DAP12,test,no,no,no,yes,yes,3,novel module(s),Low
+M47.SH.CD28z,test,yes,yes,yes,yes,yes,0,recombination of known modules,High
+HN3-IgG4H-CD8TM-BBz,test,yes,yes,yes,yes,yes,0,recombination of known modules,High
+RWB12-BBZ,test,yes,no,no,no,yes,3,novel module(s),High
+PSMA_2C6_CD8h_CD8TM_BBz,test,yes,no,yes,yes,yes,1,novel module(s),Low
+pRRL.SIN.EF1A.JAG1-B5.GS.CAR-3G,test,yes,yes,yes,yes,yes,0,recombination of known modules,High
+Hu8E5_CD8h_CD8TM_41BBz,test,yes,yes,yes,yes,yes,0,recombination of known modules,High

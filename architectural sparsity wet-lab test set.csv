@@ -1,0 +1,11 @@
+construct,library,delta,true_class,modules_verbatim,novelty_sum,novelty_norm,misclassified,modules_verbatim_full_library_101,novelty_sum_full_library_101,novelty_norm_full_library_101,rank_novelty_sum_train60,rank_novelty_norm_train60,rank_modules_verbatim_train60
+sdHER2-5_KIRS2DAP12,train_only_60,-22.0,Low,3,41,0.375423,False,3,41,0.375423,8,7,3
+F265_KIRS2DAP12,train_only_60,69.0,High,3,83,0.351957,False,3,83,0.351957,7,8,4
+scFv2_EH8_Myc_KIRS2,train_only_60,44.0,High,3,133,0.91497,False,3,132,0.887193,4,3,5
+scFv1_EH8_Myc_KIRS2,train_only_60,41.0,High,3,128,0.895886,False,3,114,0.81849,5,4,6
+M410_BBz,train_only_60,9.9,Low,3,160,0.62783,False,3,25,0.182286,3,5,7
+14g2a_KIRS2_DNAM1,train_only_60,-1.4,Low,1,230,2.197733,False,1,129,1.867667,2,2,1
+pHE_B7H3_28z,train_only_60,47.8,High,3,10,0.082966,False,3,10,0.082966,10,10,8
+pHUS 14g2a-Myc-KIRS2-dIL2RB-YXXQ BSD,train_only_60,13.0,Low,1,280,2.248447,False,1,179,1.918381,1,1,2
+pHRSIN_RWG8_BBz,train_only_60,14.5,Low,4,35,0.301724,True,4,35,0.301724,9,9,10
+pHRSIN_cita-cel_BCMA_BBz,train_only_60,59.2,High,3,126,0.55495,True,3,126,0.55495,6,6,9
